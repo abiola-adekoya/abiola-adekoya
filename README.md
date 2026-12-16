@@ -30,7 +30,7 @@ Advanced Excel | Power BI | MATLAB | Oracle ERP | SAP | NetSuite | Odoo
 - **JPY Exchange Rate Forecasting** — Quantitative forecasting of the Japanese Yen using macroeconomic and market variables, time-series modeling, out-of-sample evaluation, and scenario analysis.
 - **Stock Momentum & Portfolio Strategy Analysis** — Analysis of momentum strategies using different formation and holding periods and portfolio performance comparisons.
 - **NVIDIA & Nasdaq-100 Forecasting** — Financial time-series analysis and ARIMA forecasting using Python.
-- **Gold Prices & Economic Development in Africa** — Analysis of the relationship between global gold prices, GDP per capita, and mineral rents across selected African economies.
+- **Gold Prices & Economic Development in Africa** — https://github.com/abiola-adekoya/gold-prices-economic-development-africa/blob/main/Gold_Prices_and_Economic_Development_in_Africa_Python_Analysis%20%281%29.ipynb Analysis of the relationship between global gold prices, GDP per capita, and mineral rents across selected African economies.
 
 ### Education
 
