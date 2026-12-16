@@ -26,11 +26,11 @@ Advanced Excel | Power BI | MATLAB | Oracle ERP | SAP | NetSuite | Odoo
 
 ### Selected Projects
 
-- **Quantitative Portfolio Risk Analysis** — Portfolio risk measurement using regression, factor models, PCA, volatility modeling, Monte Carlo simulation, and Value at Risk (VaR).
-- **JPY Exchange Rate Forecasting** — Quantitative forecasting of the Japanese Yen using macroeconomic and market variables, time-series modeling, out-of-sample evaluation, and scenario analysis.
+- **Quantitative Portfolio Risk Analysis**(https://github.com/abiola-adekoya/quantitative-portfolio-risk-analysis/blob/main/FINAL_PROJECT_ABIOLA_ADEKOYA.ipynb) - Portfolio risk measurement using regression, factor models, PCA, volatility modeling, Monte Carlo simulation, and Value at Risk (VaR).
+- **JPY Exchange Rate Forecasting**(https://github.com/abiola-adekoya/jpy-exchange-rate-forecasting/blob/main/ABIOLA%20ADEKOYA_Forecasting%20the%20Japanese%20Yen%20%28JPY%29.pdf) -Quantitative forecasting of the Japanese Yen using macroeconomic and market variables, time-series modeling, out-of-sample evaluation, and scenario analysis.
 - **Stock Momentum & Portfolio Strategy Analysis** — Analysis of momentum strategies using different formation and holding periods and portfolio performance comparisons.
-- **NVIDIA & Nasdaq-100 Forecasting** — Financial time-series analysis and ARIMA forecasting using Python.
-- **[Gold Prices & Economic Development in Africa]** — (https://github.com/abiola-adekoya/gold-prices-economic-development-africa/blob/main/Gold_Prices_and_Economic_Development_in_Africa_Python_Analysis%20%281%29.ipynb)- Analysis of the relationship between global gold prices, GDP per capita, and mineral rents across selected African economies.
+- **NVIDIA & Nasdaq-100 Forecasting** (https://github.com/abiola-adekoya/quantitative-portfolio-risk-analysis/blob/main/FINAL_PROJECT_ABIOLA_ADEKOYA.ipynb) - Financial time-series analysis and ARIMA forecasting using Python.
+- **[Gold Prices & Economic Development in Africa]**(https://github.com/abiola-adekoya/gold-prices-economic-development-africa/blob/main/Gold_Prices_and_Economic_Development_in_Africa_Python_Analysis%20%281%29.ipynb) - Analysis of the relationship between global gold prices, GDP per capita, and mineral rents across selected African economies.
 
 ### Education
 
